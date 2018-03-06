@@ -3,7 +3,7 @@
  - NewsRepository: `$gizmo->news`
  - ServiceRepository: `$gizmo->service`
  - SessionRepository: `$gizmo->sessions`
- - UserRepository: `$gizmo->users`
+ - UserRepository: `$gizmo->user`
 
 ### HostRepository methods
 
@@ -88,6 +88,8 @@
 `findBy(array $criteria, [boolean $caseSensitive = false], [integer $limit = 30], [integer $skip = 0], [string $orderBy = NULL])`: Finds model instances by parameters
 
 `findOneBy(array $criteria, [boolean $caseSensitive = false])`: Find one model entry by parameters
+
+`findOneByID(integer $id)`: Find one model entry by ID
 
 `get(integer $id)`: Get model by id
 
